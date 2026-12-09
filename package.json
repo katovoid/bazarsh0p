@@ -1,0 +1,13 @@
+{
+  "name": "bazar-shop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Базар Шоп — сайт объявлений и общий API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
